@@ -58,6 +58,7 @@ Tools for automating AI training workflows and pipelines.
 - **[Airflow](https://github.com/apache/airflow)** - Platform to programmatically author, schedule, and monitor workflows.
 - **[Metaflow](https://github.com/Netflix/metaflow)** - Human-friendly Python library for building and managing ML workflows.
 - **[DVC](https://github.com/iterative/dvc)** - Data Version Control for ML projects.
+- **[ReMynd](https://remyndai.com)** - macOS desktop app that gives your computer local photographic memory for you and your AI agents. Captures focused windows and runs local audio transcription on your Mac, stored on your computer by default.
 
 ## Quality Assurance
 
